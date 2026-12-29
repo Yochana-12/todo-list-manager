@@ -6,7 +6,7 @@ def add_task():
     print("Task added successfully!")
 
 def view_tasks():
-    if tasks:
+    if not tasks:
         print("No tasks available.")
     else:
         print("\nYour Tasks:")
